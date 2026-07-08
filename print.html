@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>공주 · 대전 여행 (인쇄용)</title>
+<style>
+  @page{ size: A4; margin: 14mm 12mm; }
+  *{box-sizing:border-box;}
+  body{
+    font-family:"Apple SD Gothic Neo","Malgun Gothic",-apple-system,sans-serif;
+    color:#111; margin:0; padding:20px; max-width:900px; margin:0 auto;
+    font-size:13px; line-height:1.5;
+  }
+  h1{font-size:1.6rem;margin:0 0 4px;text-align:center;}
+  .days{text-align:center;color:#444;font-size:0.9rem;margin:0 0 16px;font-weight:600;}
+
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px;}
+  .box{border:1px solid #ccc;border-radius:6px;padding:10px 12px;}
+  .box h2{font-size:0.95rem;margin:0 0 6px;border-bottom:1px solid #ddd;padding-bottom:4px;}
+  .box p{margin:2px 0;font-size:0.88rem;}
+  .box ul{margin:2px 0;padding-left:18px;font-size:0.88rem;}
+  .box ul li{margin:2px 0;}
+  sup{color:#c0392b;font-weight:700;}
+
+  h2.city{font-size:1.2rem;margin:22px 0 8px;padding:4px 10px;background:#22223b;color:#fff;border-radius:5px;display:inline-block;}
+  h3.cat{font-size:0.95rem;margin:14px 0 4px;color:#22223b;border-left:4px solid #22223b;padding-left:8px;}
+
+  table{width:100%;border-collapse:collapse;margin-bottom:4px;font-size:0.85rem;}
+  table th{background:#f0f0ee;text-align:left;padding:5px 7px;border:1px solid #ccc;font-size:0.8rem;}
+  table td{padding:5px 7px;border:1px solid #ddd;vertical-align:top;}
+  table td.name{font-weight:700;white-space:nowrap;}
+  table td.desc{color:#333;}
+  table td.hours{color:#333;white-space:nowrap;}
+  table td.off{color:#b23a3a;white-space:nowrap;}
+
+  .refs{margin-top:26px;border-top:2px solid #22223b;padding-top:10px;}
+  .refs h3{font-size:1rem;margin:0 0 8px;}
+  .refs p{font-size:0.8rem;color:#333;margin:5px 0;}
+  .refs p sup{margin-right:3px;}
+
+  @media print{
+    body{padding:0;}
+    h2.city{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    table th{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    table{page-break-inside:auto;}
+    tr{page-break-inside:avoid;}
+    .box{page-break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+
+<h1>🧳 공주 · 대전 여행</h1>
+<p class="days">Day1 공주 (7/16 목) · Day2 공주→대전 (7/17 금) · Day3 대전 (7/18 토)</p>
+
+<div class="row2">
+  <div class="box">
+    <h2>🚄 KTX</h2>
+    <p><b>7/16(목)</b> 용산 → 공주 08:40~09:43</p>
+    <p><b>7/18(토)</b> 대전 → 서울 18:45~19:48</p>
+  </div>
+  <div class="box">
+    <h2>🏨 숙소</h2>
+    <p><b>공주</b> 저스트스테이 · 원도심(제민천 인근)</p>
+    <p><b>대전</b> 호텔인터시티 · 유성구 봉명동(유성온천역 인근)</p>
+  </div>
+</div>
+
+<div class="box">
+  <h2>🚌 이동</h2>
+  <ul>
+    <li>공주역 → 시내: 버스 또는 택시, 약 30~40분<sup>*1</sup></li>
+    <li>공주 → 대전: 시외버스, 약 40~50분<sup>*2</sup></li>
+    <li>대전 숙소 ↔ 시내: 지하철 1호선 직행, 약 20~25분<sup>*3</sup></li>
+    <li>대전역 → 성심당 골목: 도보 15~20분</li>
+    <li>둔산(한밭수목원·엑스포): 정부청사역 하차 후 버스/도보<sup>*4</sup></li>
+    <li>타슈(공공자전거) 앱 설치해두면 유용</li>
+  </ul>
+</div>
+
+<!-- ================= 공주 ================= -->
+<h2 class="city">📍 공주</h2>
+
+<h3 class="cat">음식</h3>
+<table>
+<tr><th style="width:15%">장소</th><th style="width:35%">설명</th><th style="width:30%">운영시간</th><th style="width:20%">휴무일</th></tr>
+<tr><td class="name">북경탕수육</td><td class="desc">30년전통 김피탕·탕수육 중식당</td><td class="hours">10:00~16:00(주말) / 평일~20:00</td><td class="off">월·목</td></tr>
+<tr><td class="name">피탕김탕</td><td class="desc">김치+치즈 탕수육 배달전문점</td><td class="hours">11:20~23:50 (브레이크 15:20~16:20)</td><td class="off">월</td></tr>
+<tr><td class="name">신관짬뽕</td><td class="desc">진한 고기짬뽕 전문점</td><td class="hours">11:00~15:00 (라스트오더)</td><td class="off">일</td></tr>
+<tr><td class="name">아낙네의 밀가</td><td class="desc">콩국수·육회비빔밥 식당</td><td class="hours">10:30~17:00</td><td class="off">확인불가</td></tr>
+<tr><td class="name">매향</td><td class="desc">순메밀 막국수·편육무침집</td><td class="hours">11:00~15:00</td><td class="off">확인불가</td></tr>
+</table>
+
+<h3 class="cat">카페 / 디저트</h3>
+<table>
+<tr><th style="width:15%">장소</th><th style="width:35%">설명</th><th style="width:30%">운영시간</th><th style="width:20%">휴무일</th></tr>
+<tr><td class="name">부자떡집</td><td class="desc">알밤모찌 전문 떡집</td><td class="hours">08:00~19:00 (소진시 조기마감)</td><td class="off">확인불가</td></tr>
+<tr><td class="name">베이커리 밤마을</td><td class="desc">밤빵·밤라떼 베이커리</td><td class="hours">09:00~21:00</td><td class="off">연중무휴</td></tr>
+<tr><td class="name">곡물집</td><td class="desc">한옥 곡물라떼 카페</td><td class="hours">11:00~20:00 (목~월)</td><td class="off">화·수</td></tr>
+<tr><td class="name">바므</td><td class="desc">한옥거리 밤 아이스크림</td><td class="hours">11:00~21:00</td><td class="off">월</td></tr>
+<tr><td class="name">소로빵집</td><td class="desc">제민천 앞 소금빵 베이커리</td><td class="hours">11:00~20:00</td><td class="off">화·수</td></tr>
+<tr><td class="name">루치아의뜰</td><td class="desc">공주 구도심 한옥 찻집</td><td class="hours">12:00~18:30</td><td class="off">화</td></tr>
+</table>
+
+<h3 class="cat">유적지</h3>
+<table>
+<tr><th style="width:15%">장소</th><th style="width:35%">설명</th><th style="width:30%">운영시간</th><th style="width:20%">휴무일</th></tr>
+<tr><td class="name">석장리박물관</td><td class="desc">구석기 유적 전시 박물관</td><td class="hours">하절기 09:00~18:00</td><td class="off">설·추석·1/1</td></tr>
+<tr><td class="name">무령왕릉과 왕릉원</td><td class="desc">백제 왕릉군, 유네스코 세계유산</td><td class="hours">하절기 09:00~18:00</td><td class="off">설·추석·신정</td></tr>
+<tr><td class="name">공주 중동성당</td><td class="desc">1936년 완공 고딕양식 성당</td><td class="hours">확인불가</td><td class="off">확인불가</td></tr>
+<tr><td class="name">곰나루 국민관광단지</td><td class="desc">금강변 자연 관광단지</td><td class="hours">상시개방(추정)</td><td class="off">없음(추정)</td></tr>
+<tr><td class="name">공산성</td><td class="desc">백제 웅진성 사적지</td><td class="hours">하절기 09:00~18:00</td><td class="off">설·추석·신정</td></tr>
+</table>
+
+<h3 class="cat">쇼핑 / 소품</h3>
+<table>
+<tr><th style="width:15%">장소</th><th style="width:35%">설명</th><th style="width:30%">운영시간</th><th style="width:20%">휴무일</th></tr>
+<tr><td class="name">공주 알밤센터</td><td class="desc">알밤 특산품 판매장</td><td class="hours">평일 10~18시 / 주말 10~20시</td><td class="off">월</td></tr>
+<tr><td class="name">가가책방</td><td class="desc">무인 예약제 독립서점</td><td class="hours">확인불가 (예약제)</td><td class="off">확인불가</td></tr>
+<tr><td class="name">고사리 잡화점</td><td class="desc">아기자기한 소품 판매점</td><td class="hours">12:00~18:00</td><td class="off">확인불가</td></tr>
+<tr><td class="name">유수서고</td><td class="desc">확인불가 (실존 여부 검색 안 됨)</td><td class="hours">확인불가</td><td class="off">확인불가</td></tr>
+<tr><td class="name">길담서원</td><td class="desc">인문학 독립서점</td><td class="hours">확인불가</td><td class="off">확인불가</td></tr>
+</table>
+
+<h3 class="cat">체험</h3>
+<table>
+<tr><th style="width:15%">장소</th><th style="width:35%">설명</th><th style="width:30%">운영시간</th><th style="width:20%">휴무일</th></tr>
+<tr><td class="name">고마나루 열차</td><td class="desc">공산성 일대 순환 관광열차</td><td class="hours">10:00~17:30 (30분 간격, 편도 약 40분)</td><td class="off">평일·우천 미운행</td></tr>
+<tr><td class="name">한옥마을 족욕체험장</td><td class="desc">무료 야외 족욕 체험장</td><td class="hours">10:00~17:00 (5~8월 ~18:00)</td><td class="off">매월 2·4주 월</td></tr>
+</table>
+
+<!-- ================= 대전 ================= -->
+<h2 class="city">📍 대전</h2>
+
+<h3 class="cat">음식</h3>
+<table>
+<tr><th style="width:15%">장소</th><th style="width:35%">설명</th><th style="width:30%">운영시간</th><th style="width:20%">휴무일</th></tr>
+<tr><td class="name">신선칼국수</td><td class="desc">조개칼국수·감자전 맛집</td><td class="hours">11:00~21:30</td><td class="off">월</td></tr>
+<tr><td class="name">오씨칼국수</td><td class="desc">물총칼국수 전문점</td><td class="hours">11:00~21:00 (브레이크 15:00~15:30)</td><td class="off">월</td></tr>
+<tr><td class="name">대원칼국수</td><td class="desc">칼국수·두부두루치기</td><td class="hours">11:00~21:00 (브레이크 15:00~16:30)</td><td class="off">확인불가</td></tr>
+<tr><td class="name">농민뼈구이</td><td class="desc">대흥동 뼈구이 맛집</td><td class="hours">확인불가</td><td class="off">확인불가</td></tr>
+<tr><td class="name">광천식당</td><td class="desc">두부두루치기·수육 맛집</td><td class="hours">10:30~21:30</td><td class="off">확인불가</td></tr>
+<tr><td class="name">성심당 샌드위치 정류장</td><td class="desc">샌드위치 테이크아웃 매장</td><td class="hours">확인불가 (약 08:00~21:00)</td><td class="off">연중무휴</td></tr>
+<tr><td class="name">바로그집</td><td class="desc">아이스크림 떡볶이 분식</td><td class="hours">11:00~20:00</td><td class="off">셋째주 화</td></tr>
+<tr><td class="name">태평소국밥</td><td class="desc">24시간 영업 국밥집</td><td class="hours">24시간</td><td class="off">연중무휴(추정)</td></tr>
+</table>
+
+<h3 class="cat">카페 / 디저트</h3>
+<table>
+<tr><th style="width:15%">장소</th><th style="width:35%">설명</th><th style="width:30%">운영시간</th><th style="width:20%">휴무일</th></tr>
+<tr><td class="name">Oneitto</td><td class="desc">꿈돌이 산도 샌드 카페</td><td class="hours">평일 12~20시 / 주말 11~20시</td><td class="off">확인불가</td></tr>
+<tr><td class="name">영춘모찌</td><td class="desc">하루 1000개 한정 과일모찌</td><td class="hours">09:00~15:00 (소진시 조기마감)</td><td class="off">일</td></tr>
+<tr><td class="name">흐그이모자</td><td class="desc">강아지 케이크 반려동물 카페</td><td class="hours">11:00~20:00</td><td class="off">월</td></tr>
+<tr><td class="name">성심당 본점</td><td class="desc">튀김소보로 대표 빵집</td><td class="hours">08:00~22:00</td><td class="off">연중무휴(추정)</td></tr>
+<tr><td class="name">몽심</td><td class="desc">마들렌 전문 베이커리</td><td class="hours">11:00~18:00</td><td class="off">확인불가</td></tr>
+<tr><td class="name">정동문화사</td><td class="desc">휘낭시에·까눌레 구움과자점</td><td class="hours">12:00~17:00 (소진시 마감)</td><td class="off">일·월</td></tr>
+</table>
+
+<h3 class="cat">유적지</h3>
+<table>
+<tr><th style="width:15%">장소</th><th style="width:35%">설명</th><th style="width:30%">운영시간</th><th style="width:20%">휴무일</th></tr>
+<tr><td class="name">대청호반길</td><td class="desc">대청호 산책·트레킹길</td><td class="hours">상시개방</td><td class="off">없음</td></tr>
+<tr><td class="name">한밭수목원</td><td class="desc">무료 시민 수목원 공원</td><td class="hours">4~9월 06~21시 / 10~3월 08~19시</td><td class="off">부분휴원(동원·열대 월, 서원 화)</td></tr>
+<tr><td class="name">엑스포과학공원 한빛탑</td><td class="desc">93m 대전 상징 전망타워</td><td class="hours">09:30~17:40</td><td class="off">월</td></tr>
+</table>
+
+<h3 class="cat">쇼핑 / 소품</h3>
+<table>
+<tr><th style="width:15%">장소</th><th style="width:35%">설명</th><th style="width:30%">운영시간</th><th style="width:20%">휴무일</th></tr>
+<tr><td class="name">대전 중앙시장</td><td class="desc">대전 대표 전통시장</td><td class="hours">확인불가 (점포별 상이)</td><td class="off">확인불가</td></tr>
+<tr><td class="name">Shop peek</td><td class="desc">그릇·주방 소품 편집샵</td><td class="hours">12:00~19:30</td><td class="off">수</td></tr>
+<tr><td class="name">Prelude</td><td class="desc">세계 문구·노트 소품샵</td><td class="hours">평일 12~19시 / 주말 11~20시</td><td class="off">연중무휴</td></tr>
+</table>
+
+<h3 class="cat">체험</h3>
+<table>
+<tr><th style="width:15%">장소</th><th style="width:35%">설명</th><th style="width:30%">운영시간</th><th style="width:20%">휴무일</th></tr>
+<tr><td class="name">꿈돌이하우스 2호점</td><td class="desc">한빛탑 옆 캐릭터 체험공간</td><td class="hours">하절기 10~21:30 / 동절기 10~17:30</td><td class="off">월</td></tr>
+<tr><td class="name">타슈 대여소</td><td class="desc">대전 공공자전거 대여</td><td class="hours">05:00~24:00</td><td class="off">연중무휴</td></tr>
+<tr><td class="name">유성온천 야외족욕체험장</td><td class="desc">무료 천연온천 족욕장</td><td class="hours">하절기 07~22시 / 동절기 07~21시</td><td class="off">연중무휴</td></tr>
+<tr><td class="name">성심당 빵보관소</td><td class="desc">구매한 빵 임시 냉장보관소</td><td class="hours">확인불가 (약 08:00~22:00)</td><td class="off">확인불가</td></tr>
+</table>
+
+<!-- ================= 참고 ================= -->
+<div class="refs">
+  <h3>참고 (이동 상세)</h3>
+  <p><sup>*1</sup> 공주역은 이인면 소재로 시내와 약 15km 떨어져 있음. 201번 등 시내버스 이용 시 약 30~40분, 캐리어가 있다면 택시(약 20~30분, 2.5~3만원) 추천.</p>
+  <p><sup>*2</sup> 시외버스(공주종합버스터미널 → 대전복합터미널): 1일 약 28회, 첫차 07:00~막차 21:00, 유성온천역 경유. 숙소가 유성구라 대전복합터미널보다 유성 방면 정류장 하차가 더 가까울 수 있음 — 매표 시 "유성" 경유 여부 확인 권장. 원도심 숙소→터미널은 짐이 있으니 택시(5~10분) 이용.</p>
+  <p><sup>*3</sup> 숙소(유성온천역) ~ 시내(중앙로역/대전역)는 지하철 1호선 직행, 환승 없이 약 20~25분.</p>
+  <p><sup>*4</sup> 둔산(한밭수목원·엑스포과학공원)은 정부청사역 하차 후 버스 환승 또는 도보, 유성온천역에서는 121번 버스로도 접근 가능. 공공자전거 "타슈" 앱을 설치해두면 짧은 구간 이동에 유용.</p>
+  <p style="margin-top:10px;">※ "확인불가" 표시 항목은 자료마다 정보가 다르거나 검색으로 확인되지 않은 곳입니다 — 방문 직전 네이버플레이스 또는 전화로 재확인을 권장합니다. 특히 "유수서고"는 실존 여부까지 검색으로 확인되지 않았습니다.</p>
+</div>
+
+</body>
+</html>
